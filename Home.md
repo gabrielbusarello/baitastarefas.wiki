@@ -34,3 +34,6 @@ Deve adicionar, editar ou excluir uma tarefa.
 3. Usuário confirma a exclusão.
 4. Sistema exclui os dados no BD.
 5. Sistema exibe mensagem de aviso e redireciona o usuário para [FP1].
+## [FA4] Fluxo Alternativo: Exceções
+1. Caso o campo "Tarefa" esteja vazio, Sistema exibe uma mensagem de aviso e redireciona o Usuário para [FA1.2] ou [FA2.2].
+1. Caso o campo "Tarefa" possua mais de 255 caracteres, Sistema exibe uma mensagem de aviso e redireciona o Usuário para [FA1.2] ou [FA2.2].
