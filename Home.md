@@ -5,5 +5,5 @@
 
 * Veremos agora a descrição de casos de uso:  
 ## Casos de Uso
-* Manter Tarefa: [ManterTarefa](./descricaoCasosUso/ManterTarefa.md)
-* Terminar Tarefa: [ConcluirTarefa](./descricaoCasosUso/ConcluirTarefa.md)
+* Manter Tarefa: [ManterTarefa](https://github.com/Gabriel200XX/baitastarefas/wiki/ManterTarefa)
+* Terminar Tarefa: [ConcluirTarefa](https://github.com/Gabriel200XX/baitastarefas/wiki/ConcluirTarefa)
