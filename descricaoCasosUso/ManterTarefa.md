@@ -31,4 +31,6 @@ Deve adicionar, editar ou excluir uma tarefa.
 ## [FA4] Fluxo Alternativo: Exceções
 1. Caso o campo "Tarefa" esteja vazio, Sistema exibe uma mensagem de aviso e redireciona o Usuário para [FA1.2] ou [FA2.2].
 2. Caso o campo "Tarefa" possua mais de 255 caracteres, Sistema exibe uma mensagem de aviso e redireciona o Usuário para [FA1.2] ou [FA2.2].
-3. Caso o Usuário não confirmar a exclusão, Sistema redireciona o Usuário para [FP1].
+3. Caso o campo "Previsão Término" esteja vazio, Sistema exibe uma mensagem de aviso e redireciona Usuário para [FA1.2] ou [FA2.2].
+4. Caso o campo "Previsão Término" possua mais de 15 caracteres, Sistema exibe uma mensagem de aviso e redireciona o Usuário para [FA1.2] ou [FA2.2].
+5. Caso o Usuário não confirmar a exclusão, Sistema redireciona o Usuário para [FP1].
